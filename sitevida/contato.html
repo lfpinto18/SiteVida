@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
-  <title>Site Vida</title>
+  <title>Site Vida - Contato</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="utf-8">
     
@@ -34,7 +34,7 @@
 <!-- working whit grids usig W3.CSS -->
  <header class="w3-row m1 w3-center">
     <figure class="logo w3-center">
-      <img src="imagens/logo.png">
+      <img src="imagens/logo.png" alt="Logo Animação Vida">
     </figure>
   </header>
   <nav class="w3-row m1 w3-center">
@@ -62,7 +62,7 @@
       
       </a>
 
-      <a href="contato.html" class="w3-bar-item w3-button w3-hover-none w3-border-blue w3-bottombar w3-hover-border-blue ">
+      <a href="contato.html" class="w3-bar-item w3-button w3-hover-none w3-border-blue w3-bottombar w3-hover-border-blue " aria-current="page">
       
         <h3 style="color: #8ec3eb">Contato</h3>
       
@@ -79,8 +79,8 @@
             <h5><p>rdt.desiree@gmail.com</p></h5>
             <h5><p>lfpinto@gmail.com</p></h5>
             <div class=" w3-center  ">
-            <a href="index.html">
-                <img src="imagens/logo.png" class="w3-circle" alt="logo Vida" style="width:30%">
+            <a href="index.html" aria-label="Voltar para a página inicial">
+                <img src="imagens/logo.png" class="w3-circle" alt="Logo Animação Vida" style="width:30%">
             </a>      
       </div>
             <br>
@@ -96,42 +96,42 @@
             </h5>
             <h5>
             <p>
-                <label class="w3-text-white"><b>*Nome</b></label>
-                <input class="w3-input w3-border " name="first" type="text" placeholder="Desirée" required="Digite o seu nome">
+                <label for="name" class="w3-text-white"><b>*Nome</b></label>
+                <input id="name" class="w3-input w3-border " name="name" type="text" placeholder="Desirée" required aria-required="true">
             </p>
             </h5>
 
             <h5>
             <p>      
-                <label class="w3-text-white"><b>*Email</b></label>
-                <input class="w3-input w3-border" name="last" type="text"  placeholder="exemple@exemple.com" required="Campo Obrigatório">
+                <label for="email" class="w3-text-white"><b>*Email</b></label>
+                <input id="email" class="w3-input w3-border" name="email" type="email"  placeholder="exemple@exemple.com" required aria-required="true">
                 
             </p>
             </h5>
             <h5>
             <p>
-                <label class="w3-text-white"><b>Telefone</b></label>
-                <input class="w3-input w3-border" name="last" type="tel" placeholder="(51)33441122">
+                <label for="phone" class="w3-text-white"><b>Telefone</b></label>
+                <input id="phone" class="w3-input w3-border" name="phone" type="tel" placeholder="(51)33441122">
             </p>
             </h5>
             
             <h5>
             <p>
-                <label class="w3-text-white"><b>Cidade</b></label>
-                <input class="w3-input w3-border" name="last" type="text">
+                <label for="city" class="w3-text-white"><b>Cidade</b></label>
+                <input id="city" class="w3-input w3-border" name="city" type="text">
             </p>
             </h5>
             
             <h5>
             <p>
-                <label class="w3-text-white"><b>Mensagem</b></label>
-                <input class="w3-input w3-border" name="last" type="text">
+                <label for="message" class="w3-text-white"><b>Mensagem</b></label>
+                <input id="message" class="w3-input w3-border" name="message" type="text">
             </p>
             </h5>
           
             <h5>
                 <p>      
-                <button class="w3-text-blue w3-btn w3-white">Enviar</button>
+                <button type="submit" class="w3-text-blue w3-btn w3-white">Enviar</button>
                 </p>
             </h5>
         </form>
@@ -151,14 +151,14 @@
     <div class="w3-container w3-half w3-blue">
 
       <div class="w3-half w3-center w3-blue ">
-        <a href="https://www.facebook.com/desiree.gerhardt">
-            <img src="imagens/desiree.png" class="w3-circle" alt="Desiree" style="width:50% ">
+        <a href="https://www.facebook.com/desiree.gerhardt" aria-label="Perfil do Facebook de Desiree Gerhardt">
+            <img src="imagens/desiree.png" class="w3-circle" alt="Foto de perfil de Desiree Gerhardt" style="width:50% ">
         </a>    
       </div>
 
       <div class="w3-half w3-center w3-blue ">
-        <a href="https://www.facebook.com/lfpinto92">
-            <img src="imagens/luisfelipe.png" class="w3-circle" alt="Luís Felipe" style="width:50%">
+        <a href="https://www.facebook.com/lfpinto92" aria-label="Perfil do Facebook de Luís Felipe Pinto">
+            <img src="imagens/luisfelipe.png" class="w3-circle" alt="Foto de perfil de Luís Felipe Pinto" style="width:50%">
         </a>      
       </div>
     </div>
