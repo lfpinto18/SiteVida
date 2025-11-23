@@ -481,6 +481,26 @@ footer {
   }
 }
 
+/* Sinopse Layout */
+.sinopse-layout {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.sinopse-image {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .sinopse-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Utility Classes */
 .text-center {
   text-align: center;
